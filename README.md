@@ -1,6 +1,6 @@
 # Dreams Foreign Orthopedic Mattress: Website
 
-Four-page marketing and enquiry website for **Dreams Luxurious Mattress** (Suite C19, Efab Mall, Area 11, Garki, Abuja), built by Craftmaster Desiigner.co.
+Four-page marketing and enquiry website for **Dreams Foreign Orthopedic Mattress** (Suite C19, Efab Mall, Area 11, Garki, Abuja), built by Craftmaster Desiigner.co.
 
 There is no online checkout. Every page drives visitors to **WhatsApp** or the **sales phone line**.
 
